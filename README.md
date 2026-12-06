@@ -1,8 +1,10 @@
 # Orion Workbench
 
-A desktop-first 3D inspection and revision-review tool. The terminal-inspired workspace keeps the project tree, live model, measurements, and Orion command console in one place. Models and reviews stay in your browser by default.
+A desktop-first 3D inspection and revision-review tool. The workspace keeps the project tree, live model, measurements, and Orion command console in one place. Models and reviews stay in your browser by default.
 
-![The approved Orion Workbench design: an exploded enclosure with evidence on its mount plate, a revision tree, inspector and review console.](docs/design/orion-review.png)
+[Try the live app](https://minkrov.github.io/Holographic-simulation/) · [Watch **One hole moved.**](https://minkrov.github.io/Holographic-simulation/watch/) · [Direct MP4](https://minkrov.github.io/Holographic-simulation/watch/orion-workbench-demo.mp4)
+
+![The Orion Workbench design mockup: an exploded enclosure with evidence on its mount plate, a revision tree, inspector and review console.](docs/design/orion-review.png)
 
 ## Run it
 
@@ -17,13 +19,11 @@ Open **http://127.0.0.1:5173**. For the production web build, run `npm run build
 
 ## Public demo
 
-[Open Orion Workbench](https://minkrov.github.io/Holographic-simulation/) · [Watch **One hole moved.**](https://minkrov.github.io/Holographic-simulation/watch/) · [Direct MP4](https://minkrov.github.io/Holographic-simulation/watch/orion-workbench-demo.mp4)
-
-The 80-second Relive film follows a real GLB import and a **+2.0 mm** revision change through comparison, approval, reload, and export. It has English narration and captions. The watch page includes chapters and a transcript.
+The 80-second Relive film follows a real GLB import and a **+2.0 mm** revision change through comparison, approval, reload, and export. The watch page includes chapters, English captions, and a transcript. Implementation and narration used AI assistance.
 
 `npm run build:demo` produces a static build in `dist/demo/` for GitHub Pages. It includes the reference enclosure and runs in local-engine mode. Imported files and reviews stay in the visitor’s browser; the demo has no Orion server connection.
 
-[Publish Orion demo](.github/workflows/orion-demo.yml) stages the approved film and verifies its checksum and publishes only from `arena/964109c0-holographic-simulation`, after an owner selects **Settings → Pages → Source → GitHub Actions** and allows that branch in the `github-pages` environment. The workflow checks the public player after deploying. To publish after changing those settings, re-run the latest workflow. An owner can unpublish the site in Pages settings. See [film production and playback checks](scripts/relive/README.md).
+[Publish Orion demo](.github/workflows/orion-demo.yml) runs on `main`. It verifies the MP4 checksum, publishes the app and watch page together, and checks public video playback and seeking after deployment. In **Settings → Pages**, the publishing source must be **GitHub Actions**, and `main` must be allowed in the `github-pages` environment. See [film production and playback checks](scripts/relive/README.md) for local preview instructions.
 
 ## From model to review
 

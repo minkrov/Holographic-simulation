@@ -2,7 +2,7 @@ name: Publish Orion demo
 
 on:
   push:
-    branches: [arena/964109c0-holographic-simulation]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.repository == 'minkrov/Holographic-simulation' && github.ref == 'refs/heads/arena/964109c0-holographic-simulation'
+    if: github.repository == 'minkrov/Holographic-simulation' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
