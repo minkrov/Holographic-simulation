@@ -15,11 +15,15 @@ npm run dev -- --host 127.0.0.1
 
 Open **http://127.0.0.1:5173**. For the production web build, run `npm run build` then `npm start` and open **http://127.0.0.1:4173**. `HOST` and `PORT` override the production server's bind address. No account, rendering service, or Orion credentials are required.
 
-## Public demo deployment
+## Public demo
 
-`npm run build:demo` produces a static build in `dist/demo/` that works under a GitHub Pages project URL. It includes the reference enclosure and runs in local-engine mode. Imported files and reviews stay in the visitor’s browser; the demo has no Orion server connection.
+[Open Orion Workbench](https://minkrov.github.io/Holographic-simulation/) · [Watch **One hole moved.**](https://minkrov.github.io/Holographic-simulation/watch/) · [Direct MP4](https://minkrov.github.io/Holographic-simulation/watch/orion-workbench-demo.mp4)
 
-[Publish Orion demo](.github/workflows/orion-demo.yml) publishes only from `arena/964109c0-holographic-simulation`, after an owner selects **Settings → Pages → Source → GitHub Actions**. If Pages is not enabled, the workflow verifies the static build and skips deployment. To publish after changing that setting, re-run the latest **Publish Orion demo** workflow. An owner can unpublish the site in Pages settings.
+The 80-second Relive film follows a real GLB import and a **+2.0 mm** revision change through comparison, approval, reload, and export. It has English narration and captions. The watch page includes chapters and a transcript.
+
+`npm run build:demo` produces a static build in `dist/demo/` for GitHub Pages. It includes the reference enclosure and runs in local-engine mode. Imported files and reviews stay in the visitor’s browser; the demo has no Orion server connection.
+
+[Publish Orion demo](.github/workflows/orion-demo.yml) stages the approved film and verifies its checksum and publishes only from `arena/964109c0-holographic-simulation`, after an owner selects **Settings → Pages → Source → GitHub Actions** and allows that branch in the `github-pages` environment. The workflow checks the public player after deploying. To publish after changing those settings, re-run the latest workflow. An owner can unpublish the site in Pages settings. See [film production and playback checks](scripts/relive/README.md).
 
 ## From model to review
 

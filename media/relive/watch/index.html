@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c141a">
+  <meta name="description" content="A real Orion Workbench review: import a model, find a 2 mm revision change, and reopen the saved evidence.">
+  <meta property="og:type" content="video.other">
+  <meta property="og:title" content="One hole moved. — Orion Workbench">
+  <meta property="og:description" content="An 80-second project demo for Hack Club Relive.">
+  <meta property="og:url" content="https://minkrov.github.io/Holographic-simulation/watch/">
+  <meta property="og:image" content="https://minkrov.github.io/Holographic-simulation/watch/orion-workbench-poster.jpg">
+  <meta property="og:video" content="https://minkrov.github.io/Holographic-simulation/watch/orion-workbench-demo.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="1920">
+  <meta property="og:video:height" content="1080">
+  <link rel="canonical" href="https://minkrov.github.io/Holographic-simulation/watch/">
+  <link rel="icon" href="../orion.svg" type="image/svg+xml">
+  <title>One hole moved. — Orion Workbench demo</title>
+  <link rel="stylesheet" href="./watch.css">
+  <script type="module" src="./watch.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <nav class="wrap masthead-inner" aria-label="Project">
+      <a class="brand" href="../">
+        <img src="../orion.svg" alt="" width="23" height="23">
+        Orion <span>/ Workbench</span>
+      </a>
+      <a class="launch" href="../">Open workbench <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="film-title">
+      <p class="eyebrow"><span aria-hidden="true"></span> Hack Club Relive / Project demo</p>
+      <h1 id="film-title">One hole moved<span>.</span></h1>
+      <p>Can you find a two-millimetre change before printing the next revision?</p>
+    </section>
+
+    <div class="screening">
+      <section aria-label="Orion Workbench demo video" class="screen">
+        <div class="player">
+          <video id="demo" controls playsinline preload="metadata" width="1920" height="1080"
+            poster="./orion-workbench-poster.jpg" aria-label="One hole moved. Orion Workbench demo, with English captions.">
+            <source src="./orion-workbench-demo.mp4" type="video/mp4">
+            Your browser can’t play this video. <a href="./orion-workbench-demo.mp4">Open the MP4 directly</a>.
+          </video>
+          <button type="button" class="play" data-play hidden aria-label="Play demo">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path d="M8 4.5 20 12 8 19.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+        <div class="details">
+          <span>01:20 <b aria-hidden="true">·</b> 1080p <b aria-hidden="true">·</b> English captions</span>
+          <a href="./orion-workbench-demo.mp4" download>Download MP4 <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <nav class="chapters" aria-label="Video chapters">
+        <h2 class="eyebrow">Flight log</h2>
+        <ol>
+          <li><a href="./orion-workbench-demo.mp4#t=0" data-time="0"><time datetime="PT0S">00:00</time> The question</a></li>
+          <li><a href="./orion-workbench-demo.mp4#t=4.85" data-time="4.85"><time datetime="PT4S">00:04</time> The workbench</a></li>
+          <li><a href="./orion-workbench-demo.mp4#t=14.65" data-time="14.65"><time datetime="PT14S">00:14</time> Import a GLB</a></li>
+          <li><a href="./orion-workbench-demo.mp4#t=26.4" data-time="26.4"><time datetime="PT26S">00:26</time> Explode and section</a></li>
+          <li><a href="./orion-workbench-demo.mp4#t=37.52" data-time="37.52"><time datetime="PT37S">00:37</time> Compare revisions</a></li>
+          <li><a href="./orion-workbench-demo.mp4#t=50.3" data-time="50.3"><time datetime="PT50S">00:50</time> Stage and approve</a></li>
+          <li><a href="./orion-workbench-demo.mp4#t=60.55" data-time="60.55"><time datetime="PT1M0S">01:00</time> Reopen and export</a></li>
+          <li><a href="./orion-workbench-demo.mp4#t=72.1" data-time="72.1"><time datetime="PT1M12S">01:12</time> Try it yourself</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <section class="case" aria-label="Measurement evidence M-014">
+      <div class="case-note">
+        <p class="eyebrow">M-014 / Mount plate</p>
+        <p>Same part. Same two hole centres. Different spacing.</p>
+      </div>
+      <dl class="readings">
+        <div><dt>r06 / Baseline</dt><dd>42.0 <small>mm</small></dd></div>
+        <div><dt>r07 / Current</dt><dd>44.0 <small>mm</small></dd></div>
+        <div><dt>Measured change</dt><dd class="delta">+2.0 <small>mm</small></dd></div>
+      </dl>
+    </section>
+
+    <details class="transcript">
+      <summary>Read the transcript</summary>
+      <div>
+        <p><strong>00:00 — The question.</strong> One hole moved. Would you catch it before printing the next revision? This is Orion Workbench. It puts 3D inspection, revision comparison, and a command console in one workspace.</p>
+        <p><strong>00:14 — Import.</strong> Start with a real file. Drop in a GLB or STL, then check the scale against a known dimension. The model stays in this browser. The film imports a sensor-bracket GLB, and the scale dialog reads 90 × 39 × 56 mm.</p>
+        <p><strong>00:26 — Inspect.</strong> Back on the enclosure, select the mount plate. Pull the assembly apart. Then slice through it and look inside. These controls change the view, not the source file.</p>
+        <p><strong>00:37 — Compare.</strong> Now compare revision six with revision seven. Same two hole centres: 42 millimetres before, 44 after. Open the evidence to see exactly where those numbers come from.</p>
+        <p><strong>00:50 — Review.</strong> Ask Orion to compare the revisions and prepare a review. The local engine pins the part, the camera, and the measurement. You decide whether to save it. The film clicks Save review to keep the “Hole spacing” view.</p>
+        <p><strong>01:00 — Reopen and export.</strong> Switch views, then reopen the saved review. The camera and evidence come back together. Export an annotated image or a review record with the source details. The film shows the exported viewport PNG.</p>
+        <p><strong>01:12 — Try it yourself.</strong> Inspect it. Prove it. Keep the evidence. Try Orion Workbench in your browser.</p>
+        <p><a href="./orion-workbench-en.vtt" download>Download English captions (.vtt)</a></p>
+      </div>
+    </details>
+  </main>
+
+  <footer class="wrap">
+    <p>Real browser footage of sample models. Implementation and narration used AI assistance.</p>
+    <a href="https://github.com/minkrov/Holographic-simulation/tree/arena/964109c0-holographic-simulation">Source repository ↗</a>
+  </footer>
+</body>
+</html>
