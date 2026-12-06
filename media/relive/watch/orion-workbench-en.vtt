@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.200 --> 00:00:01.720
+One hole moved.
+
+00:00:01.750 --> 00:00:04.220
+Would you catch it before printing the next revision?
+
+00:00:05.040 --> 00:00:07.190
+This is Orion Workbench.
+
+00:00:07.463 --> 00:00:11.566
+It puts 3D inspection, revision comparison,
+
+00:00:11.857 --> 00:00:14.430
+and a command console in one workspace.
+
+00:00:14.820 --> 00:00:16.717
+Start with a real file.
+
+00:00:16.980 --> 00:00:20.463
+Drop in a GLB or STL,
+
+00:00:20.717 --> 00:00:23.750
+then check the scale against a known dimension.
+
+00:00:23.947 --> 00:00:25.872
+The model stays in this browser.
+
+00:00:26.530 --> 00:00:29.225
+Back on the enclosure, select the mount plate.
+
+00:00:29.403 --> 00:00:30.924
+Pull the assembly apart.
+
+00:00:31.178 --> 00:00:33.328
+Then slice through it and look inside.
+
+00:00:33.563 --> 00:00:36.868
+These controls change the view, not the source file.
+
+00:00:37.801 --> 00:00:40.656
+Now compare revision six with revision seven.
+
+00:00:40.881 --> 00:00:42.562
+Same two hole centres:
+
+00:00:42.825 --> 00:00:45.830
+42 millimetres before, 44 after.
+
+00:00:46.046 --> 00:00:49.501
+Open the evidence to see exactly where those numbers come from.
+
+00:00:50.480 --> 00:00:53.860
+Ask Orion to compare the revisions and prepare a review.
+
+00:00:54.236 --> 00:00:57.588
+The local engine pins the part, the camera, and the measurement.
+
+00:00:57.954 --> 00:00:59.532
+You decide whether to save it.
+
+00:01:00.760 --> 00:01:03.614
+Switch views, then reopen the saved review.
+
+00:01:03.915 --> 00:01:06.178
+The camera and evidence come back together.
+
+00:01:06.394 --> 00:01:10.197
+Export an annotated image or a review record with the source details.
+
+00:01:12.397 --> 00:01:13.221
+Inspect it.
+
+00:01:13.603 --> 00:01:14.250
+Prove it.
+
+00:01:14.593 --> 00:01:15.740
+Keep the evidence.
+
+00:01:15.995 --> 00:01:18.211
+Try Orion Workbench in your browser.

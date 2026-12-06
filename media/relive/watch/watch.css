@@ -1,0 +1,105 @@
+:root {
+  color-scheme: dark;
+  --ink: #edf3f5;
+  --quiet: #acc0ca;
+  --line: #2c404a;
+  --ground: #0c141a;
+  --panel: #111f27;
+  --cyan: #92e5df;
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 62% 8%, #182d37 0, transparent 55rem), var(--ground);
+}
+a { color: var(--cyan); text-underline-offset: .23em; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+.wrap { width: min(94%, 83rem); margin-inline: auto; }
+.masthead { border-bottom: 1px solid var(--line); background: #0c141add; }
+.masthead-inner { min-height: 4.25rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.brand, .launch { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; }
+.brand { font: 600 .86rem var(--mono); text-transform: uppercase; letter-spacing: .085em; color: var(--ink); }
+.brand span { color: var(--quiet); }
+.launch { padding: .65rem .85rem; border: 1px solid #4e8486; border-radius: .2rem; font: 600 .8rem var(--mono); }
+.launch:hover { color: var(--ground); background: var(--cyan); }
+.intro { padding-block: 2rem 1.5rem; }
+.eyebrow { margin: 0; color: var(--quiet); font: 500 .75rem/1.5 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.intro .eyebrow { color: var(--cyan); display: flex; align-items: center; gap: .6rem; }
+.intro .eyebrow span { width: .43rem; height: .43rem; border: 1px solid var(--cyan); background: #284b51; transform: rotate(45deg); }
+h1 { margin: .45rem 0 .27rem; font-size: clamp(2.55rem, 5vw, 4.85rem); line-height: 1.03; font-weight: 650; letter-spacing: -.054em; }
+h1 span { color: var(--cyan); }
+.intro > p:last-child { margin: .6rem 0 0; color: var(--quiet); font-size: clamp(1rem, 2vw, 1.16rem); line-height: 1.5; }
+.screening { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14.5rem, 17.25rem); gap: 1rem; align-items: start; }
+.screen { min-width: 0; border: 1px solid var(--line); background: #0f1b23; box-shadow: 0 18px 54px #05090d4d; }
+.player { position: relative; background: #0b1319; }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.play {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  display: grid; place-items: center; width: clamp(3.35rem, 7vw, 4.35rem); aspect-ratio: 1;
+  border: 1px solid #b5f8f3; border-radius: 50%; cursor: pointer;
+  background: var(--cyan); color: var(--ground); box-shadow: 0 0 0 8px #12252cd9, 0 8px 32px #010609b3;
+  transition: background 140ms ease, box-shadow 140ms ease;
+}
+.play[hidden] { display: none; }
+.play:hover { background: #c0f3f0; box-shadow: 0 0 0 10px #326267a8, 0 8px 32px #010609b3; }
+.details {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .8rem;
+  border-top: 1px solid var(--line); padding: .8rem 1rem; color: var(--quiet);
+  font: 500 .76rem/1.4 var(--mono);
+}
+.details b { margin-inline: .15rem; color: #70949f; }
+.details a { text-decoration: none; }
+.details a:hover { text-decoration: underline; }
+.chapters { padding: .85rem .78rem .72rem; background: #101d25; border: 1px solid var(--line); }
+.chapters h2 { padding: .25rem .5rem .75rem; color: var(--cyan); }
+.chapters ol { list-style: none; margin: 0; padding: 0; }
+.chapters li { border-top: 1px solid #283940; }
+.chapters a {
+  min-height: 2.6rem; display: flex; align-items: center; gap: .75rem; padding: .4rem .5rem;
+  border-inline-start: 2px solid transparent; text-decoration: none; color: var(--ink); font-size: .86rem;
+}
+.chapters a:hover { background: #1b303a; }
+.chapters a[aria-current] { border-inline-start-color: var(--cyan); background: #203942; }
+.chapters time { color: var(--quiet); font: .76rem var(--mono); font-variant-numeric: tabular-nums; }
+.chapters a[aria-current] time { color: var(--cyan); }
+.case {
+  display: grid; grid-template-columns: 1fr 1.6fr; align-items: center;
+  border-block: 1px solid var(--line); padding-block: 1rem; margin-block: 1.4rem 1rem;
+}
+.case-note { padding-inline: .25rem 1rem; }
+.case-note > p:last-child { margin: .4rem 0 0; color: var(--quiet); font-size: .93rem; }
+.readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+.readings div { border-inline-start: 1px solid var(--line); padding: .25rem clamp(.5rem, 2vw, 1.45rem); }
+.readings dt { color: var(--quiet); font: .74rem/1.5 var(--mono); }
+.readings dd { margin: .35rem 0 0; font: 500 clamp(1.3rem, 3vw, 2.05rem)/1.15 var(--mono); white-space: nowrap; }
+.readings small { font-size: .63em; }
+.readings .delta { color: var(--cyan); }
+.transcript { border: 1px solid var(--line); background: #101d25; }
+.transcript > summary { padding: .85rem 1rem; cursor: pointer; font: 500 .85rem var(--mono); }
+.transcript > summary:hover { color: var(--cyan); }
+.transcript > div { padding: 0 1rem .25rem; max-width: 75ch; color: var(--quiet); font-size: .94rem; line-height: 1.6; }
+.transcript strong { color: var(--ink); }
+footer { padding-block: 1.35rem 1.75rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .65rem; color: var(--quiet); font-size: .8rem; }
+footer p { margin: 0; }
+@media (max-width: 58rem) {
+  .screening { grid-template-columns: minmax(0, 1fr); }
+  .chapters ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .8rem; }
+}
+@media (max-width: 34rem) {
+  .wrap { width: calc(100% - 1.5rem); }
+  .masthead-inner { min-height: 3.5rem; }
+  .brand { font-size: .68rem; letter-spacing: .035em; gap: .3rem; }
+  .brand img { width: 19px; height: 19px; }
+  .launch { font-size: .68rem; gap: .25rem; padding: .55rem .45rem; }
+  .intro { padding-block: 1.5rem 1.2rem; }
+  .case { grid-template-columns: 1fr; gap: .9rem; }
+  .readings div:first-child { border-inline-start: 0; padding-inline-start: .25rem; }
+  .readings dt, .details { font-size: .7rem; }
+  .chapters a { gap: .45rem; font-size: .78rem; }
+}
+@media (prefers-reduced-motion: reduce) { .play { transition: none; } }
